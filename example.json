@@ -1,0 +1,13 @@
+{
+  "proposal": "SYNTHETIC-001", "market": "DEMO-ONLY", "token": "YES", "category": "demo",
+  "side": "BUY", "horizon_s": 60, "quantity": 100, "owned": 0,
+  "bid": 0.39, "ask": 0.40, "fee": 0.006, "slippage": 0.004,
+  "depth": 160, "max_spread": 0.03, "p_low": 0.60, "p_high": 0.65,
+  "gross_initial": 0.20, "half_life_s": 10, "latency_s": 1,
+  "book_age_s": 0.2, "max_age_s": 1, "hold_s": 60, "scr_required": true,
+  "day_start": 1000, "equity": 1000, "free_cash": 800, "open_risk": 100,
+  "cluster_risk": 0, "daily_limit": 0.15, "normal_cap": 0.05, "kelly_scale": 0.2,
+  "losses": [], "locked_categories": [], "alerts": [], "day_locked": false,
+  "ledger_ok": true, "rules_ok": true, "sources_ok": true, "stress_ok": true,
+  "stop": false, "veto": false, "votes": {}
+}
