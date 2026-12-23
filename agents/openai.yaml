@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polymarket 事件交易審議"
+  short_description: "以七個角色評估事件、定價、倉位、停手機制及模擬交易風險"
+  default_prompt: "用 $polymarket-event-guard 評估呢個市場，列出淨優勢、否決理由同模擬交易方案。"
